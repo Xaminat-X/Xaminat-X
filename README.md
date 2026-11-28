@@ -43,6 +43,8 @@ Free checks need no account. A licence key from a paid plan unlocks the full ins
 | `explain_launch_check` | Explains a check: the rule behind it and how to fix it |
 | `verify_site` | Verifies you own a site, which unlocks the security checks |
 | `list_business_types` | Lists the 13 business types checks are judged against |
+| `cancel_launch_inspection` | Cancels an inspection that is still running |
+| `list_my_inspections` | Lists your recent inspections and report links (needs a licence or API key) |
 
 Every tool has a title and read-only or destructive hints.
 
