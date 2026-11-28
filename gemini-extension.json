@@ -1,0 +1,11 @@
+{
+  "name": "xaminat",
+  "version": "1.0.0",
+  "description": "Check any website for accessibility, privacy, consumer-law, security and speed issues, with plain-English fixes.",
+  "mcpServers": {
+    "xaminat": {
+      "httpUrl": "https://xaminat.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

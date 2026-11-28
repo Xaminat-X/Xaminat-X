@@ -30,7 +30,8 @@ https://xaminat.com/mcp
 | **Cursor** | [One-click install](https://xaminat.com/#ai), or add the URL under Settings → MCP |
 | **VS Code** (GitHub Copilot agent mode) | [One-click install](https://xaminat.com/#ai), or add the URL as an MCP server |
 | **ChatGPT** | Settings → Apps and Connectors (developer mode) → create a connector with the URL |
-| **Gemini CLI, Windsurf and others** | Any client that supports remote MCP servers over HTTP |
+| **Gemini CLI** | `gemini extensions install https://github.com/Xaminat-X/Xaminat-X` |
+| **Windsurf and others** | Any client that supports remote MCP servers over HTTP |
 
 Free checks need no account. A licence key from a paid plan unlocks the full inspection: add it as a Bearer token (`Authorization: Bearer YOUR_KEY`).
 
