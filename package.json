@@ -1,0 +1,11 @@
+{
+  "name": "xaminat-mcp",
+  "version": "1.0.0",
+  "description": "Xaminat MCP server: check any website for accessibility, privacy, consumer-law, security and speed issues, with plain-English fixes.",
+  "type": "module",
+  "bin": { "xaminat-mcp": "server.mjs" },
+  "main": "server.mjs",
+  "engines": { "node": ">=18" },
+  "homepage": "https://xaminat.com",
+  "license": "SEE LICENSE IN README.md"
+}

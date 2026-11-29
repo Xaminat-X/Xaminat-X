@@ -33,6 +33,14 @@ https://xaminat.com/mcp
 | **Gemini CLI** | `gemini extensions install https://github.com/Xaminat-X/Xaminat-X` |
 | **Windsurf and others** | Any client that supports remote MCP servers over HTTP |
 
+**Local (stdio) clients:** this repository also includes a small stdio bridge to the hosted server (no dependencies, Node.js 18+):
+
+```
+npx -y github:Xaminat-X/Xaminat-X
+```
+
+or run it with Docker (`docker build -t xaminat-mcp .` then `docker run -i --rm xaminat-mcp`). Set `XAMINAT_API_KEY` to use your licence key.
+
 Free checks need no account. A licence key from a paid plan unlocks the full inspection: add it as a Bearer token (`Authorization: Bearer YOUR_KEY`).
 
 ### Tools
