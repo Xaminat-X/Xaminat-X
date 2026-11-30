@@ -7,5 +7,5 @@
   "main": "server.mjs",
   "engines": { "node": ">=18" },
   "homepage": "https://xaminat.com",
-  "license": "SEE LICENSE IN README.md"
+  "license": "MIT"
 }

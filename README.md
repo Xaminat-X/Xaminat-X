@@ -77,4 +77,4 @@ Support: [hello@xaminat.com](mailto:hello@xaminat.com) · [Privacy](https://xami
 
 > Xaminat detects potential issues using automated checks. It isn't legal advice and doesn't certify compliance with any law.
 
-This repository holds Xaminat's public documentation and connection details. The Xaminat service itself is proprietary.
+This repository holds Xaminat's public documentation, connection details and a small stdio bridge, released under the [MIT licence](LICENSE). The Xaminat service, its scanning engine, name and logo are proprietary and not covered by that licence.
