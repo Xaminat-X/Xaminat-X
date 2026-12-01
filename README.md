@@ -54,6 +54,8 @@ Free checks need no account. A licence key from a paid plan unlocks the full ins
 | `list_business_types` | Lists the 13 business types checks are judged against |
 | `cancel_launch_inspection` | Cancels an inspection that is still running |
 | `list_my_inspections` | Lists your recent inspections and report links (needs a licence or API key) |
+| `get_my_account` | Shows your plan, whether it's active, sites used, verified sites and free reviews |
+| `delete_launch_inspection` | Deletes one of your past inspections and its report link (needs the key that ran it) |
 
 Every tool has a title and read-only or destructive hints.
 
