@@ -63,7 +63,7 @@ Every tool has a title and read-only or destructive hints.
 
 - **On the web:** a free check at [xaminat.com](https://xaminat.com), no sign-up needed
 - **REST API and webhooks:** for website builders and publish flows ([docs](https://xaminat.com/docs), [OpenAPI](https://xaminat.com/openapi.json))
-- **WordPress plugin:** coming soon to the WordPress.org plugin directory
+- **WordPress plugin:** [Xaminat Website Checker](https://wordpress.org/plugins/xaminat/) on the WordPress.org plugin directory (free)
 
 <p align="center"><img src="assets/report.jpg" alt="A Xaminat report" width="760"></p>
 
