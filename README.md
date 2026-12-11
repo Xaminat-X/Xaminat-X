@@ -7,7 +7,7 @@ Check any website for the issues that lead to complaints, fines and lawsuits, wi
 
 ---
 
-Xaminat checks a website's public pages the way a careful visitor would: on a phone, a laptop and at 400% zoom. It runs **143 automated checks across 18 areas**, judged by type of business, and explains every finding: where it is, why it matters and how to fix it.
+Xaminat checks a website's public pages the way a careful visitor would: on a phone, a laptop and at 400% zoom. It runs **160 automated checks across 18 areas**, judged by type of business, and explains every finding: where it is, why it matters and how to fix it.
 
 **Australian law first, with checks for the US, UK and EU:** accessibility (WCAG 2.2 AA), privacy and cookies, consumer law and terms, email consent, security, SEO and AI visibility, speed, and more.
 
